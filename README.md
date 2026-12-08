@@ -1,8 +1,8 @@
 ## EXPERIMENT NO. 1 – VERIFICATION OF KIRCHHOFF'S LAWS
 
-| **Name:** |  | **Reg. No.:** |  |
+| **Name:** | LAKSHMI NARASIMAN K | **Reg. No.:** |212225230146  |
 |---|---|---|---|
-| **Date:** | | **Batch / Section:** | |
+| **Date:** |13/10/2026 | **Batch / Section:** | 26OD2248|
 
 ---
 
